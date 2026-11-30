@@ -1,0 +1,65 @@
+1.html is a web development programming used to create static websites.
+ex: you tube ,cricbuzz, KLU ERP
+2.The structure of html program is
+html is a collection of tags
+Every tag must maintain open and closed tags
+EX:
+    <html>.......open tag
+    </html>......closed tag
+------------------------------------------------
+<head>
+</head>
+_________________
+
+Structure of HTML Program:
+-------------------------
+<!Doctype>
+<html>
+<title>
+</title>
+<body>
+----------------
+----------------
+----------------
+</body>
+</html>
+_____________________
+Various tags used in web development or design:
+-----------------------------------------------
+Heading Tags:
+   <h1></h1>
+   <h2></h2>
+   <h3></h3>
+   <h4></h4>
+   <h5></h5>
+   <h6></h6>
+-----------------------------------------------
+If you want to display a group of lines then <p></p> tag is used.
+<br>.....break tag or self ended tag.
+<hr>.....to keep display line horizontally.
+Both <br> and <hr> both are self ended tags.
+-----------------------------------------------
+EX: Write an HTML program to display an employee table with the following details:
+   emdid
+   empname
+   empsalary
+   empimage
+   edit
+   delete
+Sol: 
+  <table>......</table>
+<tr>....</tr>..Table row 
+<th>.......</th>...table heading
+<td>......</td>....table data
+--------------------------------
+image tag :
+after creating the folder , place an image into the folder .
+i have given an image in telegram download that image and place that image into the folder S15.
+after paste the image into my folder , kindly check the name of the image 
+ex: my image is :image.webp
+
+How to dispaLy an image on webpage?
+<img src = "name of the image along with extension" alt ="not found
+---------------------------
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css-
+
